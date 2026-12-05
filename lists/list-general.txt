@@ -1,3 +1,11 @@
+^dns.google
+^dns.quad9.net
+^dns.nextdns.io
+^doh.opendns.com
+^doh.cleanbrowsing.org
+^freedns.controld.com
+^wikimedia-dns.org
+^cloudflare-dns.com
 cloudflare-ech.com
 encryptedsni.com
 cloudflareaccess.com
@@ -15,6 +23,7 @@ cloudflarestatus.com
 cloudflarestorage.com
 cloudflarestream.com
 cloudflaretest.com
+cloudfront.net
 dis.gd
 discord-attachments-uploads-prd.storage.googleapis.com
 discord.app
@@ -39,11 +48,16 @@ discordpartygames.com
 discordsays.com
 discordsez.com
 discordstatus.com
+zendesk.com
 frankerfacez.com
 ffzap.com
 betterttv.net
 7tv.app
 7tv.io
+localizeapi.com
+klipy.com
+live-video.net
+googlevideo.com
 10tv.app
 7tv.gg
 api.7tv.app
@@ -58,8 +72,6 @@ cdn.frankerfacez.com
 api.ffzap.com
 api.frankerfacez.com
 compute-1.amazonaws.com
-cloudfront.net
-localizeapi.com
 whitewolf.fandom.com
 fandom.com
 app.roll20.net
@@ -82,7 +94,6 @@ sm.pinimg.com
 twitch.tv
 ttvnw.net
 jtvnw.net
-live-video.net
 twitchcdn.net
 assets.twitch.tv
 id.twitch.tv
