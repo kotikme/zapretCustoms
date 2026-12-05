@@ -110,3 +110,13 @@ wacom.com
 cdn.wacom.com
 deepseek.com
 chat.deepseek.com
+web.telegram.org
+cloudflare.com
+cloudflare.net
+cloudflarewarp.com
+1111-releases.cloudflareclient.com
+one.one.one.one
+api.cloudflareclient.com
+pkg.cloudflareclient.com
+cloudflare-quic.com
+warp.plus
